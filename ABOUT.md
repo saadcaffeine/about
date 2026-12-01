@@ -28,6 +28,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 
 ### 2026
 
+- **Dec** — [Enabling Lives Festival 2026: 3D printing & open-source BrailleRap (Enabling Village, i'mable Collective Space)](https://www.instagram.com/reel/DgKUmC_By9E/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **Oct** — [International Repair Day events (Enabling Village & Punggol Library)](https://repairday.org/) · Maker · _Workshop_ · `Tech Salvage`
 - **Oct** — [GOSH 2026 (Kathmandu): Making DIY macro lens for smartphones](https://openhardware.science/gosh-2026-kathmandu-nepal/) · Facilitator · _Workshop_ · `Open Governance`
 - **Oct** — [Meshtastic field test, Kathmandu (GOSH 2026)](https://github.com/saadcaffeine/Meshtastic-GOSHkathmandu) · Maker · _Project_ · `Tech Salvage`
