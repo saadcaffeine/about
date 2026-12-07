@@ -27,6 +27,10 @@ I believe open source is infrastructure for democracy. The recipe should always 
 ## Timeline (2013–2026)
 
 ### 2026
+- **Dec** — Maker Faire Shenzhen 2026, Alpha Camp: "Open Hardware for Good" panel (with Charles Barrete & Fadia Elgharib; moderated by Andrew Lamb) · Panelist · _Panel_ · `Open Governance`
+- **Dec** — [Maker Faire Shenzhen 2026, Alpha Camp: "CitizenQuack: Think Outside the Sensor Box!" (with Miriam Choi & Claire Chaikin-Bryan)](https://ediblemakerspace.com/citizenquack/) · Co-facilitator · _Workshop_ · `Tech Salvage`
+- **Dec** — FAN2026 Visit & Exchange Programme, SUSTech School of Design (Shenzhen): 3D-Printed Assistive Technology Workshop · Workshop Lead · _Workshop_ · `Inclusive Design`
+- **Dec** — [Techsmith Innovator Bootcamp & Summit 2026 (Shenzhen)](https://techsmith2026.lovable.app/) · Speaker & Maker · _Summit_ · `Open Governance`
 - **Dec** — [Enabling Lives Festival 2026: 3D printing & open-source BrailleRap (Enabling Village, i'mable Collective Space)](https://www.instagram.com/reel/DgKUmC_By9E/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **Oct** — [International Repair Day events (Enabling Village & Punggol Library)](https://repairday.org/) [🗄️](archive/2026-repairday-home/) · Maker · _Workshop_ · `Tech Salvage`
 - **Oct** — [GOSH 2026 (Kathmandu): Making DIY macro lens for smartphones](https://openhardware.science/gosh-2026-kathmandu-nepal/) [🗄️](archive/2026-gosh-kathmandu/) · Facilitator · _Workshop_ · `Open Governance`
@@ -244,6 +248,10 @@ Two low-cost refreshable braille concepts following BrailleRap, listed here as c
 
 ### 2026
 
+- **Panel** — Maker Faire Shenzhen 2026, Alpha Camp: "Open Hardware for Good" · Panelist, with Charles Barrete & Fadia Elgharib; moderated by Andrew Lamb
+- **Workshop** — Maker Faire Shenzhen 2026, Alpha Camp: "CitizenQuack: Think Outside the Sensor Box!" · Co-facilitator, with Miriam Choi & Claire Chaikin-Bryan
+- **Workshop** — FAN2026, SUSTech School of Design (Shenzhen): 3D-Printed Assistive Technology Workshop · Workshop Lead
+- **Summit** — [Techsmith Innovator Bootcamp & Summit 2026 (Shenzhen)](https://techsmith2026.lovable.app/) · Speaker & Maker
 - **Talk** — [re:publica 2026 (Berlin): "Imagine Dragons: Critical Participatory Co-Design"](https://re-publica.com/de/session/imagine-dragons-critical-participatory-co-design-strange-camera) · Speaker, with Regina Sipos & Daniel Wessolek
 - **Talk** — [re:publica 2026 (Berlin): "AI Around Us"](https://re-publica.com/de/session/ai-around-us-tools-markets-and-future-work) · Speaker, with Fadia Elgharib & Salih Mahmod
 - **Talk** — [re:publica 2026 (Berlin): "Error 418: The First Webcam"](https://re-publica.com/de/session/error-418-first-webcam) · Speaker
