@@ -29,7 +29,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 ### 2026
 - **Dec** — [Maker Faire Shenzhen 2026: SalvageGarden Assistive Makerspace booth H01 — co-created open-source 3D-printable assistive devices (Vanke Design Commune, Nanshan)](https://www.instagram.com/p/DgwD9tsEqsr/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **Dec** — [Maker Faire Shenzhen 2026, Alpha Camp: "Thermoforming 3D-Printable Assistive Devices" hands-on workshop](https://www.linkedin.com/posts/chaihuomakerspace_makerfaireshenzhen-alphacamp-assistivetechnology-activity-7531533032340656128-gn36) · Facilitator · _Workshop_ · `Inclusive Design`
-- **Dec** — Maker Faire Shenzhen 2026, Alpha Camp: "Open Hardware for Good" panel (with Charles Barrete & Fadia Elgharib; moderated by Andrew Lamb) · Panelist · _Panel_ · `Open Governance`
+- **Dec** — Maker Faire Shenzhen 2026, Alpha Camp: "Open Hardware for Good" panel (with Charles Barrete & Fadia Elgharib; moderated by Andrew Lamb) [🗄️](archive/2026-maker-faire-shenzhen-speaker-certificate/) · Panelist · _Panel_ · `Open Governance`
 - **Dec** — [Maker Faire Shenzhen 2026, Alpha Camp: "CitizenQuack: Think Outside the Sensor Box!" (with Miriam Choi & Claire Chaikin-Bryan)](https://ediblemakerspace.com/citizenquack/) · Co-facilitator · _Workshop_ · `Tech Salvage`
 - **Dec** — FAN2026 Visit & Exchange Programme, SUSTech School of Design (Shenzhen): 3D-Printed Assistive Technology Workshop · Workshop Lead · _Workshop_ · `Inclusive Design`
 - **Dec** — [Techsmith Innovator Bootcamp & Summit 2026 (Shenzhen)](https://techsmith2026.lovable.app/) · Speaker & Maker · _Summit_ · `Open Governance`

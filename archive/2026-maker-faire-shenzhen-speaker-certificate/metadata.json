@@ -1,0 +1,26 @@
+{
+  "archive_path": "archive/2026-maker-faire-shenzhen-speaker-certificate/",
+  "capture_method": "certificate PDF supplied by Saad Chinoy, archived as-is; preview PNG rendered from the PDF",
+  "captured": "2026-12-24",
+  "event_year": "2026",
+  "pdf_capture": {
+    "captured": "2026-12-24",
+    "file": "snapshot.pdf",
+    "size_bytes": 479497,
+    "status": "Stored in shoebox repo (see snapshot_url).",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-maker-faire-shenzhen-speaker-certificate/snapshot.pdf"
+  },
+  "preview_png": {
+    "captured": "2026-12-24",
+    "file": "preview.png",
+    "size_bytes": 1105573,
+    "status": "Stored in shoebox repo (see preview_url)."
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-maker-faire-shenzhen-speaker-certificate/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2026-maker-faire-shenzhen-speaker-certificate",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-maker-faire-shenzhen-speaker-certificate/snapshot.pdf",
+  "source_note": "Certificate supplied by Saad Chinoy on 24 December 2026; no source URL. Preserved as issued, including two typos in the English line (\"articpated\", \"Maker Fare\").",
+  "source_url": null,
+  "title": "Maker Faire Shenzhen 2026 — Alpha Camp Speaker Certificate",
+  "version": "v1"
+}
