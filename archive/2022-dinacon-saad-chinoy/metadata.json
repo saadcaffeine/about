@@ -5,16 +5,19 @@
   "captured": "2026-12-28",
   "archive_path": "archive/2022-dinacon-saad-chinoy/",
   "version": "v1",
-  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "capture_method": "live-browser PDF capture (quarterly discovery-sweep batch, 28 Dec 2026); preview rendered from first page of PDF",
   "pdf_capture": {
     "file": "snapshot.pdf",
-    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "size": "1013 KB",
+    "size_bytes": 1037046,
+    "status": "Stored in shoebox repo (see snapshot_url).",
     "captured": "2026-12-28",
     "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2022-dinacon-saad-chinoy/snapshot.pdf"
   },
   "preview_png": {
     "file": "preview.png",
-    "status": "pending live-browser capture and upload to shoebox repo",
+    "size_bytes": 257594,
+    "status": "captured, stored in shoebox repo",
     "captured": "2026-12-28"
   },
   "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2022-dinacon-saad-chinoy/preview.png",
