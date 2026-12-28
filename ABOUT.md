@@ -33,7 +33,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Dec** — [Maker Faire Shenzhen 2026, Alpha Camp: "CitizenQuack: Think Outside the Sensor Box!" (with Miriam Choi & Claire Chaikin-Bryan)](https://ediblemakerspace.com/citizenquack/) · Co-facilitator · _Workshop_ · `Tech Salvage`
 - **Dec** — FAN2026 Visit & Exchange Programme, SUSTech School of Design (Shenzhen): 3D-Printed Assistive Technology Workshop · Workshop Lead · _Workshop_ · `Inclusive Design`
 - **Dec** — [Techsmith Innovator Bootcamp & Summit 2026 (Shenzhen)](https://techsmith2026.lovable.app/) · Speaker & Maker · _Summit_ · `Open Governance`
-- **Dec** — [Enabling Lives Festival 2026: 3D printing & open-source BrailleRap (Enabling Village, i'mable Collective Space)](https://www.instagram.com/reel/DgKUmC_By9E/) · Exhibitor · _Exhibition_ · `Inclusive Design`
+- **Dec** — [Enabling Lives Festival 2026: 3D printing & open-source BrailleRap (Enabling Village, i'mable Collective Space)](https://www.instagram.com/reel/DgKUmC_By9E/) [🗄️](archive/2026-salvagegarden-braille-machine-oscar/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **Oct** — [International Repair Day events (Enabling Village & Punggol Library)](https://repairday.org/) [🗄️](archive/2026-repairday-home/) · Maker · _Workshop_ · `Tech Salvage`
 - **Oct** — [GOSH 2026 (Kathmandu): Making DIY macro lens for smartphones](https://openhardware.science/gosh-2026-kathmandu-nepal/) [🗄️](archive/2026-gosh-kathmandu/) · Facilitator · _Workshop_ · `Open Governance`
 - **Oct** — [Meshtastic field test, Kathmandu (GOSH 2026)](https://github.com/saadcaffeine/Meshtastic-GOSHkathmandu) [🗄️](archive/2026-meshtastic-goshkathmandu/) · Maker · _Project_ · `Tech Salvage`
@@ -111,7 +111,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Jun** — [PlayPlayFair 2023 (Fusionopolis): inclusive game booth](https://www.origame.co/post/play-play-fair-2023-recap) [🗄️](archive/2023-playplayfair/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **May** — Regional Inclusive Design Hubs · Lead · _Strategy_ · `Inclusive Design`
 - **Mar** — FREAK lab: Microbial Fuel Cells · Facilitator · _Workshop_ · `Bio Making`
-- **Feb** — NTU CCA IdeasFest III: "FOOD — Eat. Secure. Sustain." · Lecturer · _Speaking_ · `Bio Making`
+- **Feb** — [NTU CCA IdeasFest III: "FOOD — Eat. Secure. Sustain."](https://ntu.ccasingapore.org/programme/ntu-cca-ideas-fest-iii/) [🗄️](archive/2023-ntu-cca-ideasfest/) · Lecturer · _Speaking_ · `Bio Making`
 - **Feb** — IdeasFest III: Vegan Leather · Facilitator · _Workshop_ · `Bio Making`
 - **Jan** — [Punggol MakeIT Launch](https://www.nlb.gov.sg/) · Advisor · _Milestone_ · `Inclusive Design`
 
@@ -124,7 +124,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Oct** — SCOBY Bio-materials Study · Lead · _Research_ · `Bio Making`
 - **Aug** — Projector X: Picturehouse Launch · Creative Tech · _Technical_ · `Tech Salvage` 🎨
 - **Jul** — [Dinacon: Bioplastics & SCOBY](https://dinacon.org/) [🗄️](archive/2022-dinacon/) · Facilitator · _Workshop_ · `Bio Making`
-- **Jul** — [Dinacon: Papaya-based Coffee](https://dinacon.org/) · Facilitator · _Workshop_ · `Bio Making`
+- **Jul** — [Dinacon: Papaya-based Coffee](https://dinacon.org/) [🗄️](archive/2022-dinacon-saad-chinoy/) · Facilitator · _Workshop_ · `Bio Making`
 - **Jul** — ShroomMonitor (Fluffynator) · Co-Maker (w/ Cris Silva, Pramo, Brian) · _Project_ · `Bio Making`
 - **Jun** — [re:publica 22: Cards Against Planet](https://re-publica.com/) [🗄️](archive/2022-republica-home/) · Creator · _Art_ · `Critical Play` 🎨
 - **Mar** — Making with Meaning Panel · Panelist · _Speaking_ · `Inclusive Design`

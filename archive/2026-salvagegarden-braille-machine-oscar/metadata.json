@@ -1,0 +1,19 @@
+{
+  "title": "\"The braille machine\" — Oscar's favourite part of the festival (SalvageGarden)",
+  "source_url": "https://salvage.garden/the-braille-machine-oscars-favourite-part-of-the-festival/",
+  "event_year": "2026",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2026-salvagegarden-braille-machine-oscar/",
+  "version": "v1",
+  "capture_method": "capture attempted 28 December 2026 — salvage.garden returned 404 for the post URL (intermittent host fault); reference recorded without files, snapshot to be captured when the site serves the post again",
+  "pdf_capture": {
+    "status": "No snapshot captured yet — source returned 404 on 28 December 2026; retry when salvage.garden is serving normally."
+  },
+  "preview_png": {
+    "status": "No preview captured yet — same 404."
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-salvagegarden-braille-machine-oscar/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2026-salvagegarden-braille-machine-oscar",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-salvagegarden-braille-machine-oscar/snapshot.pdf",
+  "note": "Capture pending: salvage.garden returned 404 for this URL on 28 December 2026 (intermittent host fault); reference recorded, snapshot to be captured when the site serves the post again."
+}

@@ -1,0 +1,23 @@
+{
+  "title": "School of Questioning: June Edition 2024 — Post-Museum",
+  "source_url": "https://post-museum.org/root/2024/06/10/school-of-questioning-june-edition-2024/",
+  "event_year": "2024",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2024-post-museum-school-of-questioning/",
+  "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2024-post-museum-school-of-questioning/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2024-post-museum-school-of-questioning/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2024-post-museum-school-of-questioning",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2024-post-museum-school-of-questioning/snapshot.pdf"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Ascott Launches Holistic Disability Inclusion Playbook for Accommodation Sector",
+  "source_url": "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2025/ascott-launches-holistic-disability-inclusion-playbook-for-accommodation-sector",
+  "event_year": "2025",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2025-ascott-disability-inclusion-playbook/",
+  "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-ascott-disability-inclusion-playbook/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-ascott-disability-inclusion-playbook/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2025-ascott-disability-inclusion-playbook",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-ascott-disability-inclusion-playbook/snapshot.pdf",
+  "note": "The release describes SalvageGarden as \"Southeast Asia's first assistive tech makerspace\"; preserved as published."
+}
