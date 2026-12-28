@@ -1,0 +1,24 @@
+{
+  "title": "Exploring how technology makes the arts more inclusive! — Singapore Repertory Theatre",
+  "source_url": "https://www.srt.com.sg/article/technology-and-arts",
+  "event_year": "2022",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2022-srt-wearable-captioning-contact/",
+  "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2022-srt-wearable-captioning-contact/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2022-srt-wearable-captioning-contact/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2022-srt-wearable-captioning-contact",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2022-srt-wearable-captioning-contact/snapshot.pdf",
+  "note": "The post calls Saad \"the founder of Salvage Garden\"; preserved as published, not endorsed — SalvageGarden was co-founded with other volunteers."
+}

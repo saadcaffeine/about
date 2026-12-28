@@ -1,0 +1,23 @@
+{
+  "title": "NTU CCA IdeasFest 2023 FOOD — Eat. Secure. Sustain. (programme)",
+  "source_url": "https://ntu.ccasingapore.org/programme/ntu-cca-ideas-fest-iii/",
+  "event_year": "2023",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2023-ntu-cca-ideasfest/",
+  "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2023-ntu-cca-ideasfest/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2023-ntu-cca-ideasfest/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2023-ntu-cca-ideasfest",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2023-ntu-cca-ideasfest/snapshot.pdf"
+}

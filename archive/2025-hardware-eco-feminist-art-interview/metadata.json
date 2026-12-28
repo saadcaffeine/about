@@ -1,0 +1,27 @@
+{
+  "title": "Interview with Saad Chinoy — Hardware and Eco-Feminist Art (transcript Verlag, 2025)",
+  "source_url": "https://www.inlibra.com/document/download/pdf/uuid/0958f5c9-d053-313b-890f-87d9d09b7ebb",
+  "event_year": "2025",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2025-hardware-eco-feminist-art-interview/",
+  "version": "v1",
+  "capture_method": "Saad's pages (book pp. 195–198) extracted 28 December 2026 from the open-access chapter PDF (inlibra, DOI 10.14361/9783839419328-019); preview rendered from first archived page",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "size": "68 KB",
+    "size_bytes": 69643,
+    "status": "Staged locally for upload to shoebox repo (see snapshot_url); link 404 until upload lands.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-hardware-eco-feminist-art-interview/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "size_bytes": 288429,
+    "status": "Staged locally for upload to shoebox repo; link 404 until upload lands.",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-hardware-eco-feminist-art-interview/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2025-hardware-eco-feminist-art-interview",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-hardware-eco-feminist-art-interview/snapshot.pdf",
+  "note": "Book year given as 2025 by the publisher/library records (ebook 9 December 2025); one author page lists 2024. Snapshot is Saad's 4 pages extracted from the open-access chapter PDF."
+}

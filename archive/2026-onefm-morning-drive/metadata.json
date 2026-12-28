@@ -1,16 +1,26 @@
 {
   "title": "ONE FM 91.3 Morning Drive interview",
-  "source_url": "https://www.listennotes.com/hi/podcasts/the-morning-drive/interview-the-morning-drive-qgEUywDfhsv/",
+  "source_url": "https://audio.sph.com.sg/video/2632596/",
   "event_year": "2026",
-  "captured": "2026-11-15",
-  "capture_method": "live-browser capture attempted 15 November 2026 — the Listen Notes page is login-gated (site-wide sign-in wall); no snapshot could be taken, no Wayback copy exists and no direct link to the original ONE FM audio was found. Reference recorded without files.",
+  "captured": "2026-12-28",
   "archive_path": "archive/2026-onefm-morning-drive/",
   "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
   "pdf_capture": {
-    "status": "No snapshot captured — the Listen Notes page is login-gated (site-wide sign-in wall, 15 Nov 2026); no Wayback snapshot exists and no direct link to the original audio was found."
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-onefm-morning-drive/snapshot.pdf"
   },
   "preview_png": {
-    "status": "No preview captured — same login gate; nothing to render."
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
   },
-  "note": "No files are stored for this item: the reference page could not be captured (see pdf_capture.status). A snapshot can be added later if the page becomes accessible."
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-onefm-morning-drive/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2026-onefm-morning-drive",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-onefm-morning-drive/snapshot.pdf",
+  "note": "The page calls Saad and LJ \"co-founders of Salvage Garden\"; preserved as published. SalvageGarden was co-founded by Saad with other volunteers and formalised with LJ's help in 2022.",
+  "previous_source_url": "https://www.listennotes.com/hi/podcasts/the-morning-drive/interview-the-morning-drive-qgEUywDfhsv/",
+  "source_upgrade": "28 December 2026: source upgraded from Listen Notes (login-gated, no snapshot possible) to the original SPH Audio broadcaster page; same engagement, entry not duplicated."
 }

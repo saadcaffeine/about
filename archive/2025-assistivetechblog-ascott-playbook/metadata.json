@@ -1,0 +1,23 @@
+{
+  "title": "Hotels Get a New Roadmap for Accessibility: Inside Ascott's Open-Access Disability Inclusion Playbook",
+  "source_url": "https://assistivetechnologyblog.com/hotels-get-a-new-roadmap-for-accessibility-disability-inclusion-playbook/",
+  "event_year": "2025",
+  "captured": "2026-12-28",
+  "archive_path": "archive/2025-assistivetechblog-ascott-playbook/",
+  "version": "v1",
+  "capture_method": "live-browser PDF + first-screen PNG capture (quarterly discovery-sweep batch, 28 Dec 2026) — capture pending",
+  "pdf_capture": {
+    "file": "snapshot.pdf",
+    "status": "pending live-browser capture and upload to shoebox repo; link 404 until capture and upload land.",
+    "captured": "2026-12-28",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-assistivetechblog-ascott-playbook/snapshot.pdf"
+  },
+  "preview_png": {
+    "file": "preview.png",
+    "status": "pending live-browser capture and upload to shoebox repo",
+    "captured": "2026-12-28"
+  },
+  "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-assistivetechblog-ascott-playbook/preview.png",
+  "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2025-assistivetechblog-ascott-playbook",
+  "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-assistivetechblog-ascott-playbook/snapshot.pdf"
+}
