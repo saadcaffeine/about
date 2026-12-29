@@ -40,6 +40,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Sep** — [Shaping Hearts 2026: SalvageGarden hands-on booth & SPD hexagonal-tile heart mural (Punggol Digital District)](https://shapinghearts.cdc.gov.sg/programmes/shaping-hearts-2026-exhibitions/punggol-digital-district/) [🗄️](archive/2026-shaping-hearts-punggol/) · Facilitator · _Festival_ · `Inclusive Design`
 - **Sep** — SPD community arts activities: 3D-printed assistive painting aids & hexagonal alphabet tiles for the Shaping Hearts mural (various SPD centres) · Co-organizer · _Workshop_ · `Inclusive Design`
 - **Jun** — [GIG: From Bhutan to Singapore — spreading an open-source Braille printer](https://globalinnovationgathering.org/2026/06/15/from-bhutan-to-singapore-spreading-an-open-source-braille-printer-across-southeast-asia-and-to-the-world/) [🗄️](archive/2026-gig-bhutan-braille/) · Featured · _Media_ · `Inclusive Design`
+- **Jun** — [GIG Fund micro-grant: Thread-Sense V1 (US$5,000)](https://globalinnovationgathering.org/gig-fund/) [🗄️](archive/2026-gig-fund-thread-sense/) · Grantee · _Grant_ · `Open Governance`
 - **May** — [Open Hardware Summit 2026 (Berlin): ReMaking with 3DPrinter parts](https://2026.oshwa.org/workshops/170-lightning-talks/) [🗄️](archive/2026-ohs-remaking-lightning-talks/) · Speaker · _Speaking_ · `Open Governance`
 - **May** — re:publica 2026 (Berlin): Imagine Dragons, AI Around Us, Error 418 · Speaker · _Speaking_ · `Open Governance`
 - **Mar** — [FOSSASIA Summit 2026 (Bangkok) — incl. Community Day 8 Mar](https://summit.fossasia.org/) [🗄️](archive/2026-fossasia-home/) · Speaker · _Speaking_ · `Tech Salvage`
@@ -50,6 +51,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 ### 2025
 - **Dec** — [TechAble Enabling Lives Festival 2025: 3D printing & open-source Braille Embosser (Enabling Village, Village Green)](https://alvinology.com/2025/11/30/singapores-enabling-lives-festival-returns-for-its-5th-edition-as-enabling-village-marks-10th-anniversary/) [🗄️](archive/2025-enabling-lives-alvinology/) · Exhibitor · _Exhibition_ · `Inclusive Design`
 - **Nov** — [FAN25 (Fab Asia Network): Prototyping Fab Cities](https://fab.city/) [🗄️](archive/2025-fab-city-home/) · Lead · _Workshop_ · `Tech Salvage`
+- **Nov** — [Ascott Disability Inclusion Playbook: assistive amenities toolkit co-developed with SalvageGarden, piloted at four Singapore properties](https://www.discoverasr.com/en/the-ascott-limited/newsroom/2025/ascott-launches-holistic-disability-inclusion-playbook-for-accommodation-sector) [🗄️](archive/2025-ascott-disability-inclusion-playbook/) · Co-developer · _Project_ · `Inclusive Design`
 - **Oct** — [i'mable × Salvage Garden](https://www.imable.sg/) [🗄️](archive/2025-imable-home/) · Strategy Lead · _Strategy_ · `Inclusive Design`
 - **Oct** — [M.I.T. Sundays National Expansion](https://www.nlb.gov.sg/) [🗄️](archive/2025-nlb-home/) · Expansion Lead · _Milestone_ · `Inclusive Design`
 - **Oct** — [i'mable (SG Enable) Panel](https://www.imable.sg/) · Advisor · _Advisory_ · `Inclusive Design`
@@ -62,6 +64,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Jul** — [SpudnikLab Bali Science Kit](https://spudniklab.com/) [🗄️](archive/2025-spudniklab-home/) · Facilitator · _Workshop_ · `Digital Equity`
 - **Jun** — [GOSH Community Call](https://openhardware.science/) [🗄️](archive/2025-openhardware-home/) · Leader · _Facilitator_ · `Open Governance`
 - **Jun** — IASDR 2025 DESIGN NEXT (Taipei) · Presenter · _Conference_ · `Inclusive Design`
+- **Jun** — [Open Hardware Summit 2025: guest speaker presenting BrailleRap (Hackster.io speaker roundup)](https://www.hackster.io/news/incredible-guest-speakers-share-their-insights-and-projects-at-open-hardware-summit-2025-14aaef6eaf19) [🗄️](archive/2025-hackster-ohs-guest-speakers/) · Guest Speaker · _Speaking_ · `Open Governance`
 - **May** — ArtScience Museum: SalvageGarden outreach booth & participatory design talk · Facilitator · _Workshop_ · `Inclusive Design`
 - **May** — [OSHWA: Re-making an Open Source Braille Printer](https://2025.oshwa.org/talks/170-saad-chinoy/) [🗄️](archive/2025-oshwa-braille-printer/) · Speaker · _Speaking_ · `Open Governance`
 - **May** — [Make-a-thek / GIG Showcase](https://gig.global/) [🗄️](archive/2025-gig-home/) · Speaker · _Speaking_ · `Inclusive Design`
@@ -76,6 +79,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Jan** — [ST Feature: SalvageGarden — 3D-printed limbs & tools](https://www.straitstimes.com/tech/3d-printed-limbs-tools-co-created-by-spore-non-profit-group-plug-assistive-tech-gaps) [🗄️](archive/2025-straitstimes-home/) · Co-founder · _Media_ · `Inclusive Design`
 - **Jan** — [Bespoke Tools: Irene Lim](https://www.asiaautomate.com/articles/3d-printed-hands-tools-co-created-by-singapore-non-profit-group-plug-assistive-tech-gaps) [🗄️](archive/2025-bespoke-tools-asiaautomate/) · Co-Creator · _Project_ · `Inclusive Design`
 - **Jan** — IAAC: Activating Communities — Hyperlocal Recycling, 3D Prints, and Inclusion · Guest Lecturer · _Guest Lecture_ · `Inclusive Design`
+- **—** — ["Interview with Saad Chinoy" in Hardware and Eco-Feminist Art (Reis & Wuschitz, transcript Verlag), pp.195–198 — EdibleMakerspace and mud/microbial batteries](https://www.inlibra.com/document/download/pdf/uuid/0958f5c9-d053-313b-890f-87d9d09b7ebb) [🗄️](archive/2025-hardware-eco-feminist-art-interview/) · Interviewee · _Publication_ · `Bio Making`
 - **—** — [Fab City Awards 2025](https://fab.city/awards/fab-city-awards-2025) [🗄️](archive/2025-fab-city-awards-2025/) · Jury Member · _Advisory_ · `Open Governance`
 
 ### 2024
@@ -90,6 +94,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Jul** — Slogan: Make Things That Make Sense · Author · _Philosophy_ · `Open Governance`
 - **Jun** — Trotify (BikingHacks Coconut) · Maker · _Project_ · `Critical Play`
 - **Jun** — [PlayPlayFair 2024 (Fusionopolis): inclusive game booth](https://www.origame.co/play-play-fair) [🗄️](archive/2024-playplayfair/) · Exhibitor · _Exhibition_ · `Inclusive Design`
+- **Jun** — [Post-Museum School of Questioning: June Edition 2024 — one of four educators](https://post-museum.org/root/2024/06/10/school-of-questioning-june-edition-2024/) [🗄️](archive/2024-post-museum-school-of-questioning/) · Educator · _Workshop_ · `Bio Making`
 - **May** — [re:publica 24: Constructive Care Cafe (DIY Caffeinator)](https://re-publica.com/de/session/constructive-care-cafe) [🗄️](archive/2024-republica-care-cafe/) · Co-Host (w/ Regina Sipos, Adriana Cabrera) · _Technical_ · `Tech Salvage`
 - **May** — [re:publica 24: BrailleRap Bhutan — how we replicated an open-source braille printer and so can you](https://re-publica.com/de/session/braillerap-bhutan-how-we-replicated-opensource-braille-printer-and-so-can-you) [🗄️](archive/2024-republica-braillerap-bhutan/) · Speaker (w/ Felipe Schmidt Fonseca) · _Speaking_ · `Open Governance`
 - **Apr** — [FOSSASIA Summit 2024 (Hanoi)](https://summit.fossasia.org/) · Speaker · _Speaking_ · `Tech Salvage`
@@ -127,6 +132,7 @@ I believe open source is infrastructure for democracy. The recipe should always 
 - **Jul** — [Dinacon: Papaya-based Coffee](https://dinacon.org/) [🗄️](archive/2022-dinacon-saad-chinoy/) · Facilitator · _Workshop_ · `Bio Making`
 - **Jul** — ShroomMonitor (Fluffynator) · Co-Maker (w/ Cris Silva, Pramo, Brian) · _Project_ · `Bio Making`
 - **Jun** — [re:publica 22: Cards Against Planet](https://re-publica.com/) [🗄️](archive/2022-republica-home/) · Creator · _Art_ · `Critical Play` 🎨
+- **Jun** — [Singapore Repertory Theatre C-O-N-T-A-C-T: wearable caption device built at SalvageGarden](https://www.srt.com.sg/article/technology-and-arts) [🗄️](archive/2022-srt-wearable-captioning-contact/) · Maker · _Project_ · `Inclusive Design`
 - **Mar** — Making with Meaning Panel · Panelist · _Speaking_ · `Inclusive Design`
 - **Jan** — Critical Making Toolbox · Contributor · _Toolbox_ · `Open Governance`
 
