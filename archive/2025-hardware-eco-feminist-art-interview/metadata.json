@@ -10,14 +10,14 @@
     "file": "snapshot.pdf",
     "size": "68 KB",
     "size_bytes": 69643,
-    "status": "Staged locally for upload to shoebox repo (see snapshot_url); link 404 until upload lands.",
+    "status": "Stored in shoebox repo (see snapshot_url).",
     "captured": "2026-12-28",
     "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-hardware-eco-feminist-art-interview/snapshot.pdf"
   },
   "preview_png": {
     "file": "preview.png",
     "size_bytes": 288429,
-    "status": "Staged locally for upload to shoebox repo; link 404 until upload lands.",
+    "status": "captured, stored in shoebox repo",
     "captured": "2026-12-28"
   },
   "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2025-hardware-eco-feminist-art-interview/preview.png",
