@@ -60,8 +60,8 @@ for (const y of years) {
     const open = asLink
       ? `<a class="${cls}" data-theme="${e.theme}" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${e.title} — ${e.role} (opens in new tab)${e.art ? ', arts & museum engagement' : ''}`)}">`
       : `<div class="${cls}" data-theme="${e.theme}">`;
-    const title = e.archive && e.url
-      ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">${esc(e.title)} ↗</a> <a href="${esc(e.archive)}" aria-label="View archive snapshot" title="Archive snapshot">🗄️</a>`
+    const title = e.archive
+      ? `${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">${esc(e.title)} ↗</a>` : esc(e.title)} <a href="${esc(e.archive)}" aria-label="View archive snapshot" title="Archive snapshot">🗄️</a>`
       : esc(e.title);
     tl += `          ${open}\n`;
     tl += `            <div class="entry-meta"><span class="entry-month">${esc(e.month)}</span> <span class="entry-cat" aria-label="Category: ${esc(e.cat)}">${esc(e.cat)}</span></div>\n`;
