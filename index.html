@@ -85,7 +85,7 @@
     "url": "https://ediblemakerspace.com/about/",
     "name": "Saad Chinoy — About",
     "inLanguage": "en",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-30",
     "mainEntity": { "@id": "https://ediblemakerspace.com/about/#person" }
   }
   </script>
@@ -2761,7 +2761,7 @@
               <span class="entry-month">${entry.month}</span>
               <span class="entry-cat" aria-label="Category: ${entry.cat}">${entry.cat}</span>
             </div>
-            <div class="entry-title">${artBadge}${entry.archive && entry.url ? `<a href="${entry.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">${entry.title} ↗</a> <a href="${entry.archive}" aria-label="View archive snapshot" title="Archive snapshot">🗄️</a>` : entry.title}</div>
+            <div class="entry-title">${artBadge}${entry.archive ? `${entry.url ? `<a href="${entry.url}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; color:inherit;">${entry.title} ↗</a>` : entry.title} <a href="${entry.archive}" aria-label="View archive snapshot" title="Archive snapshot">🗄️</a>` : entry.title}</div>
             <div class="entry-role">${entry.role}${entry.url ? ' ↗' : ''}</div>
           `;
 
