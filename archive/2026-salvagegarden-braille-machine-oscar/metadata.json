@@ -2,18 +2,26 @@
   "title": "\"The braille machine\" — Oscar's favourite part of the festival (SalvageGarden)",
   "source_url": "https://salvage.garden/the-braille-machine-oscars-favourite-part-of-the-festival/",
   "event_year": "2026",
-  "captured": "2026-12-28",
+  "captured": "2026-12-31",
   "archive_path": "archive/2026-salvagegarden-braille-machine-oscar/",
   "version": "v1",
-  "capture_method": "capture attempted 28 December 2026 — salvage.garden returned 404 for the post URL (intermittent host fault); reference recorded without files, snapshot to be captured when the site serves the post again",
+  "capture_method": "live-browser PDF capture (31 Dec 2026, after salvage.garden served the post again; first attempt 28 Dec 2026 returned 404 during the intermittent host fault); preview rendered from first page of PDF",
   "pdf_capture": {
-    "status": "No snapshot captured yet — source returned 404 on 28 December 2026; retry when salvage.garden is serving normally."
+    "file": "snapshot.pdf",
+    "size": "1.7 MB",
+    "size_bytes": 1755420,
+    "status": "Stored in shoebox repo (see snapshot_url).",
+    "captured": "2026-12-31",
+    "url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-salvagegarden-braille-machine-oscar/snapshot.pdf"
   },
   "preview_png": {
-    "status": "No preview captured yet — same 404."
+    "file": "preview.png",
+    "size_bytes": 136425,
+    "status": "captured, stored in shoebox repo",
+    "captured": "2026-12-31"
   },
   "preview_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-salvagegarden-braille-machine-oscar/preview.png",
   "repo_folder": "https://github.com/saadcaffeine/shoebox/tree/main/2026-salvagegarden-braille-machine-oscar",
   "snapshot_url": "https://raw.githubusercontent.com/saadcaffeine/shoebox/main/2026-salvagegarden-braille-machine-oscar/snapshot.pdf",
-  "note": "Capture pending: salvage.garden returned 404 for this URL on 28 December 2026 (intermittent host fault); reference recorded, snapshot to be captured when the site serves the post again."
+  "note": "Capture was pending after salvage.garden returned 404 for this URL on 28 December 2026 (intermittent host fault); captured live on 31 December 2026 once the site served the post again."
 }
